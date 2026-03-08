@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PrimeNest Real Estate – Find your dream home. Browse apartments, villas, and properties in your city." />
+  <title>PrimeNest Real Estate – Find Your Dream Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏠</div>
+        Prime<span>Nest</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="agents.html">Agents</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="properties.html">Properties</a>
+  <a href="agents.html">Agents</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- ═══ HERO ══════════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">⭐ #1 Rated Real Estate Agency</div>
+      <h1>Find Your <span>Dream Home</span><br>With Confidence</h1>
+      <p>Browse the best apartments, villas, and properties in your city — verified listings, trusted agents, unmatched expertise.</p>
+      <div class="hero-btns">
+        <a href="properties.html" class="btn btn-primary">🏡 Browse Properties</a>
+        <a href="agents.html" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5)">Meet Our Agents</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat-item">
+          <span class="stat-num" data-target="2400" data-suffix="+">0+</span>
+          <span class="stat-label">Properties Listed</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="stat-num" data-target="1800" data-suffix="+">0+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="stat-num" data-target="15" data-suffix="">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="stat-num" data-target="98" data-suffix="%">0%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SEARCH BAR ════════════════════════════════════════ -->
+<section class="search-section">
+  <div class="container">
+    <div class="search-bar fade-in">
+      <p class="search-bar-title">🔍 Smart Property Search</p>
+      <form class="search-form" action="properties.html" method="get">
+        <div class="search-field">
+          <label for="location">Location</label>
+          <input type="text" id="location" name="location" placeholder="City, neighborhood or ZIP…" />
+        </div>
+        <div class="search-field">
+          <label for="type">Property Type</label>
+          <select id="type" name="type">
+            <option value="">All Types</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+            <option>Townhouse</option>
+            <option>Penthouse</option>
+            <option>Bungalow</option>
+            <option>Condo</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label for="budget">Price Range</label>
+          <select id="budget" name="budget">
+            <option value="">Any Budget</option>
+            <option>Under $200,000</option>
+            <option>$200,000 – $500,000</option>
+            <option>$500,000 – $1,000,000</option>
+            <option>Above $1,000,000</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FEATURED PROPERTIES ══════════════════════════════ -->
+<section class="section-pad bg-off-white">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="section-tag">✨ Hand-Picked</span>
+      <h2 class="section-title">Featured Properties</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Explore our curated selection of premium properties, verified and ready for you.</p>
+    </div>
+    <div class="properties-grid">
+
+      <!-- Card 1 -->
+      <article class="property-card fade-in" data-type="villa" data-location="beverly hills" data-price="1250000">
+        <div class="property-card-img">
+          <img src="images/property-villa.png" alt="Luxury Villa in Beverly Hills" loading="lazy" />
+          <span class="property-badge">Featured</span>
+        </div>
+        <div class="property-card-body">
+          <div class="property-price">$1,250,000 <span>/property</span></div>
+          <h3 class="property-title">Luxury Estate Villa</h3>
+          <div class="property-location">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Beverly Hills, CA
+          </div>
+          <div class="property-features">
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h18M5 20V8l7-5 7 5v12"/></svg>
+              5 Beds
+            </div>
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              4 Baths
+            </div>
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+              4,200 sq ft
+            </div>
+          </div>
+          <div class="property-card-footer">
+            <a href="property-details.html" class="btn btn-primary btn-sm">View Details</a>
+            <span style="font-size:0.8rem;color:var(--gray-500)">Pool · Garage</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="property-card fade-in" data-type="apartment" data-location="manhattan" data-price="780000">
+        <div class="property-card-img">
+          <img src="images/property-apartment.png" alt="Downtown Apartment Manhattan" loading="lazy" />
+          <span class="property-badge" style="background:var(--navy);color:var(--white)">New</span>
+        </div>
+        <div class="property-card-body">
+          <div class="property-price">$780,000 <span>/property</span></div>
+          <h3 class="property-title">Downtown City Apartment</h3>
+          <div class="property-location">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Manhattan, NY
+          </div>
+          <div class="property-features">
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h18M5 20V8l7-5 7 5v12"/></svg>
+              3 Beds
+            </div>
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              2 Baths
+            </div>
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+              1,850 sq ft
+            </div>
+          </div>
+          <div class="property-card-footer">
+            <a href="property-details.html" class="btn btn-primary btn-sm">View Details</a>
+            <span style="font-size:0.8rem;color:var(--gray-500)">Rooftop · Gym</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="property-card fade-in" data-type="townhouse" data-location="chicago" data-price="450000">
+        <div class="property-card-img">
+          <img src="images/property-townhouse.png" alt="Townhouse in Chicago" loading="lazy" />
+          <span class="property-badge" style="background:#22c55e;color:#fff">Hot Deal</span>
+        </div>
+        <div class="property-card-body">
+          <div class="property-price">$450,000 <span>/property</span></div>
+          <h3 class="property-title">Modern Townhouse</h3>
+          <div class="property-location">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Chicago, IL
+          </div>
+          <div class="property-features">
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h18M5 20V8l7-5 7 5v12"/></svg>
+              4 Beds
+            </div>
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              3 Baths
+            </div>
+            <div class="prop-feat">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+              2,400 sq ft
+            </div>
+          </div>
+          <div class="property-card-footer">
+            <a href="property-details.html" class="btn btn-primary btn-sm">View Details</a>
+            <span style="font-size:0.8rem;color:var(--gray-500)">2 Garage · Garden</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="text-center" style="margin-top:3rem;">
+      <a href="properties.html" class="btn btn-navy">View All Properties →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY CHOOSE US ═════════════════════════════════════ -->
+<section class="section-pad">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="section-tag">🌟 Why PrimeNest</span>
+      <h2 class="section-title">Your Trusted Real Estate Partner</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">We bring together expertise, integrity, and innovation to deliver exceptional real estate experiences.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-in">
+        <div class="feature-icon">🏆</div>
+        <h3>15+ Years Experience</h3>
+        <p>A decade and a half of local market expertise, giving you the edge in every transaction.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">✅</div>
+        <h3>Verified Listings</h3>
+        <p>Every property is thoroughly verified and inspected. Zero hidden surprises for buyers.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">👔</div>
+        <h3>Trusted Agents</h3>
+        <p>Our 30+ licensed agents are top-rated professionals committed to your success.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">💰</div>
+        <h3>Best Price Guarantee</h3>
+        <p>We negotiate on your behalf to ensure you always get the best value for your investment.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">📱</div>
+        <h3>24/7 Support</h3>
+        <p>Our dedicated support team is always available to answer your questions and concerns.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">🔒</div>
+        <h3>Secure Transactions</h3>
+        <p>End-to-end secure processes with full legal compliance and transparent documentation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ══════════════════════════════════════════════ -->
+<section class="section-pad-sm bg-navy">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-box fade-in" style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+        <span class="stat-number" data-target="2400" data-suffix="+">2400+</span>
+        <p class="stat-label" style="color:rgba(255,255,255,0.55)">Properties Listed</p>
+      </div>
+      <div class="stat-box fade-in" style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+        <span class="stat-number" data-target="1800" data-suffix="+">1800+</span>
+        <p class="stat-label" style="color:rgba(255,255,255,0.55)">Happy Clients</p>
+      </div>
+      <div class="stat-box fade-in" style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+        <span class="stat-number" data-target="30" data-suffix="+">30+</span>
+        <p class="stat-label" style="color:rgba(255,255,255,0.55)">Expert Agents</p>
+      </div>
+      <div class="stat-box fade-in" style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+        <span class="stat-number" data-target="15" data-suffix="">15</span>
+        <p class="stat-label" style="color:rgba(255,255,255,0.55)">Years of Excellence</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TOP AGENTS ════════════════════════════════════════ -->
+<section class="section-pad bg-off-white">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="section-tag">👔 Our Experts</span>
+      <h2 class="section-title">Meet Our Top Agents</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Experienced, dedicated, and passionate about helping you find the perfect property.</p>
+    </div>
+    <div class="agents-grid">
+
+      <div class="agent-card fade-in">
+        <div class="agent-img-wrap">
+          <img src="images/agent-james.png" alt="James Carter" loading="lazy" />
+          <div class="agent-overlay"></div>
+          <div class="agent-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="agent-body">
+          <p class="agent-name">James Carter</p>
+          <p class="agent-role">Luxury Specialist</p>
+          <p class="agent-info">📞 <a href="tel:+12125550101">+1 (212) 555-0101</a></p>
+          <p class="agent-info">✉️ <a href="mailto:james@primenest.com">james@primenest.com</a></p>
+          <div class="agent-divider"></div>
+          <p class="agent-listings"><strong>48</strong> Active Listings</p>
+        </div>
+      </div>
+
+      <div class="agent-card fade-in">
+        <div class="agent-img-wrap">
+          <img src="images/agent-sarah.png" alt="Sarah Mitchell" loading="lazy" />
+          <div class="agent-overlay"></div>
+          <div class="agent-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="agent-body">
+          <p class="agent-name">Sarah Mitchell</p>
+          <p class="agent-role">Residential Expert</p>
+          <p class="agent-info">📞 <a href="tel:+12125550102">+1 (212) 555-0102</a></p>
+          <p class="agent-info">✉️ <a href="mailto:sarah@primenest.com">sarah@primenest.com</a></p>
+          <div class="agent-divider"></div>
+          <p class="agent-listings"><strong>62</strong> Active Listings</p>
+        </div>
+      </div>
+
+      <div class="agent-card fade-in">
+        <div class="agent-img-wrap">
+          <img src="images/agent-david.png" alt="David Okonkwo" loading="lazy" />
+          <div class="agent-overlay"></div>
+          <div class="agent-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="agent-body">
+          <p class="agent-name">David Okonkwo</p>
+          <p class="agent-role">Commercial Expert</p>
+          <p class="agent-info">📞 <a href="tel:+12125550103">+1 (212) 555-0103</a></p>
+          <p class="agent-info">✉️ <a href="mailto:david@primenest.com">david@primenest.com</a></p>
+          <div class="agent-divider"></div>
+          <p class="agent-listings"><strong>35</strong> Active Listings</p>
+        </div>
+      </div>
+
+      <div class="agent-card fade-in">
+        <div class="agent-img-wrap">
+          <img src="images/agent-emily.png" alt="Emily Harrington" loading="lazy" />
+          <div class="agent-overlay"></div>
+          <div class="agent-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="agent-body">
+          <p class="agent-name">Emily Harrington</p>
+          <p class="agent-role">Investment Advisor</p>
+          <p class="agent-info">📞 <a href="tel:+12125550104">+1 (212) 555-0104</a></p>
+          <p class="agent-info">✉️ <a href="mailto:emily@primenest.com">emily@primenest.com</a></p>
+          <div class="agent-divider"></div>
+          <p class="agent-listings"><strong>57</strong> Active Listings</p>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center" style="margin-top:3rem;">
+      <a href="agents.html" class="btn btn-navy">View All Agents →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ══════════════════════════════════════ -->
+<section class="section-pad">
+  <div class="container">
+    <div class="text-center fade-in">
+      <span class="section-tag">💬 Client Stories</span>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Real stories from real people who found their perfect home with PrimeNest.</p>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"PrimeNest helped us find our dream home in just 3 weeks! James was incredibly professional and patient throughout the entire process. Highly recommended!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MR</div>
+          <div>
+            <p class="testimonial-name">Michael Robinson</p>
+            <p class="testimonial-role">Homeowner, Beverly Hills</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The team at PrimeNest is exceptional. Sarah found us a stunning apartment within our budget and negotiated a fantastic deal. We saved over $30,000!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AT</div>
+          <div>
+            <p class="testimonial-name">Amanda Torres</p>
+            <p class="testimonial-role">First-time Buyer, Manhattan</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Selling my property through PrimeNest was seamless. They handled everything professionally and sold above the asking price within 10 days. Outstanding!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">JL</div>
+          <div>
+            <p class="testimonial-name">Jonathan Lee</p>
+            <p class="testimonial-role">Property Seller, Chicago</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ════════════════════════════════════════════════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-content fade-in">
+      <span class="section-tag" style="background:rgba(201,168,76,0.15);border-color:rgba(201,168,76,0.3)">🚀 Ready to Begin?</span>
+      <h2>Your Perfect Home is One<br>Click Away</h2>
+      <p>Connect with a PrimeNest agent today and let us guide you to the property of your dreams — hassle-free.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-primary">📞 Contact an Agent</a>
+        <a href="properties.html" class="btn btn-white">Browse Properties</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:0.5rem;display:inline-flex">
+          <div class="nav-logo-icon">🏠</div>
+          Prime<span>Nest</span>
+        </a>
+        <p>Your trusted partner in real estate since 2009. We connect buyers, sellers, and renters with premium properties across the country.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="agents.html">Our Agents</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Property Types</h4>
+        <ul>
+          <li><a href="properties.html">Apartments</a></li>
+          <li><a href="properties.html">Villas &amp; Estates</a></li>
+          <li><a href="properties.html">Townhouses</a></li>
+          <li><a href="properties.html">Penthouses</a></li>
+          <li><a href="properties.html">Bungalows</a></li>
+          <li><a href="properties.html">Condos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>350 Fifth Avenue, Suite 7000<br>New York, NY 10118</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.26H6.6a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.13 6.13l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.23 17l-.31-.08z"/></svg>
+          <span>+1 (800) 555-NEST</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>info@primenest.com</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 PrimeNest Real Estate. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backToTop" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border:none;border-radius:50%;cursor:pointer;font-size:1.1rem;box-shadow:0 4px 16px rgba(201,168,76,0.4);opacity:0;pointer-events:none;transition:opacity 0.3s,transform 0.3s;z-index:500;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

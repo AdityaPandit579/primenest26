@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Learn about PrimeNest Real Estate – 15 years of experience, trusted agents, and a commitment to finding your perfect property." />
+    <title>About Us – PrimeNest Real Estate</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
+    <style>
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-img-wrap {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+
+        .about-img-wrap img {
+            width: 100%;
+            height: 440px;
+            object-fit: cover;
+        }
+
+        .about-badge-float {
+            position: absolute;
+            bottom: 2rem;
+            left: -1.5rem;
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.25rem 1.5rem;
+            box-shadow: var(--shadow-md);
+            border-left: 4px solid var(--gold);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .value-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.75rem;
+            border: 1px solid var(--gray-200);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition);
+        }
+
+        .value-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .value-icon {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .about-badge-float {
+                left: 0;
+            }
+
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .values-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--gold), transparent);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.45rem;
+            top: 0.3rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--gold);
+            border: 2px solid var(--white);
+            box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.25);
+        }
+
+        .timeline-year {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 0.08em;
+            margin-bottom: 0.25rem;
+        }
+
+        .timeline-title {
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 0.3rem;
+            font-family: var(--font-serif);
+        }
+
+        .timeline-text {
+            font-size: 0.88rem;
+            color: var(--gray-500);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-icon">🏠</div>
+                    Prime<span>Nest</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="properties.html">Properties</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="agents.html">Agents</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- ═══ PAGE HEADER ═══════════════════════════════════════ -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">›</span>
+                <span>About Us</span>
+            </div>
+            <h1>About PrimeNest</h1>
+            <p>Building trust through excellence in real estate since 2009</p>
+        </div>
+    </header>
+
+    <!-- ═══ ABOUT SECTION ════════════════════════════════════ -->
+    <section class="section-pad">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-img-wrap fade-in">
+                    <img src="images/about-office.png" alt="PrimeNest Office" loading="lazy" />
+                    <div class="about-badge-float">
+                        <div style="font-size:1.8rem;font-weight:700;color:var(--navy);font-family:var(--font-serif);">
+                            15+</div>
+                        <div style="font-size:0.8rem;color:var(--gray-500);">Years of Excellence</div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <span class="section-tag">🏢 Our Story</span>
+                    <h2 class="section-title">A Legacy of Real Estate Excellence</h2>
+                    <div class="gold-bar"></div>
+                    <p style="margin-bottom:1.25rem;">Founded in 2009, PrimeNest Real Estate began with a simple
+                        mission: to make buying, selling, and renting property a transparent, trustworthy, and rewarding
+                        experience for everyone.</p>
+                    <p style="margin-bottom:1.25rem;">What started as a small boutique agency in New York has grown into
+                        one of the region's most respected real estate firms, with over 30 licensed agents, 2,400+
+                        properties listed, and $2 billion in total sales volume.</p>
+                    <p style="margin-bottom:2rem;">We pride ourselves on building meaningful, long-term relationships
+                        with our clients — because for us, real estate isn't just about transactions. It's about helping
+                        people find where they truly belong.</p>
+                    <div style="display:flex;gap:2rem;margin-bottom:2rem;flex-wrap:wrap;">
+                        <div>
+                            <div
+                                style="font-size:2rem;font-weight:700;color:var(--gold);font-family:var(--font-serif);">
+                                $2B+</div>
+                            <div style="font-size:0.8rem;color:var(--gray-500);">Total Sales Volume</div>
+                        </div>
+                        <div>
+                            <div
+                                style="font-size:2rem;font-weight:700;color:var(--gold);font-family:var(--font-serif);">
+                                1,800+</div>
+                            <div style="font-size:0.8rem;color:var(--gray-500);">Satisfied Clients</div>
+                        </div>
+                        <div>
+                            <div
+                                style="font-size:2rem;font-weight:700;color:var(--gold);font-family:var(--font-serif);">
+                                98%</div>
+                            <div style="font-size:0.8rem;color:var(--gray-500);">Client Satisfaction</div>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">Work With Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ STATS BAR ═════════════════════════════════════════ -->
+    <section class="section-pad-sm bg-navy">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box fade-in"
+                    style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+                    <span class="stat-number" data-target="2400" data-suffix="+">2400+</span>
+                    <p class="stat-label" style="color:rgba(255,255,255,0.55)">Properties Sold</p>
+                </div>
+                <div class="stat-box fade-in"
+                    style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+                    <span class="stat-number" data-target="1800" data-suffix="+">1800+</span>
+                    <p class="stat-label" style="color:rgba(255,255,255,0.55)">Happy Families</p>
+                </div>
+                <div class="stat-box fade-in"
+                    style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+                    <span class="stat-number" data-target="30" data-suffix="+">30+</span>
+                    <p class="stat-label" style="color:rgba(255,255,255,0.55)">Licensed Agents</p>
+                </div>
+                <div class="stat-box fade-in"
+                    style="background:rgba(255,255,255,0.04);border-color:rgba(201,168,76,0.15)">
+                    <span class="stat-number" data-target="15" data-suffix="">15</span>
+                    <p class="stat-label" style="color:rgba(255,255,255,0.55)">Years in Business</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ MISSION & VALUES ═══════════════════════════════════ -->
+    <section class="section-pad bg-off-white">
+        <div class="container">
+            <div class="text-center fade-in">
+                <span class="section-tag">💎 Our Values</span>
+                <h2 class="section-title">Mission &amp; Core Values</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Everything we do is guided by these foundational principles that put our
+                    clients first.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card fade-in">
+                    <div class="value-icon">🤝</div>
+                    <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Integrity</h3>
+                    <p style="font-size:0.88rem;color:var(--gray-500);">We operate with complete transparency and
+                        honesty in every transaction, no exceptions.</p>
+                </div>
+                <div class="value-card fade-in">
+                    <div class="value-icon">⭐</div>
+                    <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Excellence</h3>
+                    <p style="font-size:0.88rem;color:var(--gray-500);">We deliver the highest standard of service,
+                        always going above and beyond for clients.</p>
+                </div>
+                <div class="value-card fade-in">
+                    <div class="value-icon">💡</div>
+                    <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Innovation</h3>
+                    <p style="font-size:0.88rem;color:var(--gray-500);">We leverage cutting-edge technology and market
+                        insights to give clients a competitive advantage.</p>
+                </div>
+                <div class="value-card fade-in">
+                    <div class="value-icon">❤️</div>
+                    <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Client-First</h3>
+                    <p style="font-size:0.88rem;color:var(--gray-500);">Your needs, goals, and satisfaction are always
+                        our top priority — from search to closing.</p>
+                </div>
+                <div class="value-card fade-in">
+                    <div class="value-icon">🤲</div>
+                    <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Community</h3>
+                    <p style="font-size:0.88rem;color:var(--gray-500);">We invest in the communities we serve,
+                        supporting local initiatives and sustainable development.</p>
+                </div>
+                <div class="value-card fade-in">
+                    <div class="value-icon">📈</div>
+                    <h3 style="font-size:1.05rem;margin-bottom:0.5rem;">Growth</h3>
+                    <p style="font-size:0.88rem;color:var(--gray-500);">We're committed to continuous learning and
+                        improvement for both our team and our clients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ TIMELINE ══════════════════════════════════════════ -->
+    <section class="section-pad">
+        <div class="container">
+            <div
+                style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;max-width:960px;margin:0 auto;">
+                <div class="fade-in">
+                    <span class="section-tag">📅 Our Journey</span>
+                    <h2 class="section-title">15 Years of Milestones</h2>
+                    <div class="gold-bar"></div>
+                    <p style="margin-bottom:2rem;color:var(--gray-500);">From a small NYC startup to a nationally
+                        recognized real estate brand — here's how we got here.</p>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2009</div>
+                            <div class="timeline-title">PrimeNest Founded</div>
+                            <p class="timeline-text">Opened our first office in Manhattan with a team of 5 passionate
+                                agents.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2012</div>
+                            <div class="timeline-title">100 Properties Milestone</div>
+                            <p class="timeline-text">Reached our first 100 successful property closings and expanded to
+                                Brooklyn.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2015</div>
+                            <div class="timeline-title">Multi-City Expansion</div>
+                            <p class="timeline-text">Opened offices in Chicago, Miami, and Los Angeles, growing to 20+
+                                agents.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2019</div>
+                            <div class="timeline-title">$1 Billion in Sales</div>
+                            <p class="timeline-text">Surpassed $1B in cumulative sales volume and launched our digital
+                                platform.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-title">#1 Award &amp; $2B Milestone</div>
+                            <p class="timeline-text">Named Best Real Estate Agency in New York and exceeded $2B in total
+                                sales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <div
+                        style="background:linear-gradient(135deg,var(--navy),var(--navy-light));border-radius:var(--radius-lg);padding:2.5rem;color:var(--white);height:100%;">
+                        <h3 style="color:var(--white);margin-bottom:0.5rem;font-size:1.4rem;">Our Mission</h3>
+                        <div style="width:40px;height:2px;background:var(--gold);margin:0.75rem 0 1.25rem;"></div>
+                        <p style="color:rgba(255,255,255,0.75);margin-bottom:1.5rem;line-height:1.8;">"To be the most
+                            trusted real estate partner for individuals and families, empowering them through expert
+                            guidance, innovative technology, and unwavering integrity — from the first search to the
+                            final closing."</p>
+                        <div style="border-top:1px solid rgba(255,255,255,0.1);padding-top:1.5rem;margin-top:1rem;">
+                            <h4 style="color:var(--white);font-size:1rem;margin-bottom:1rem;">Awards &amp; Recognition
+                            </h4>
+                            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+                                <div style="display:flex;align-items:center;gap:0.75rem;"><span
+                                        style="font-size:1.2rem;">🏆</span><span
+                                        style="color:rgba(255,255,255,0.7);font-size:0.88rem;">Best Real Estate Agency –
+                                        New York 2024</span></div>
+                                <div style="display:flex;align-items:center;gap:0.75rem;"><span
+                                        style="font-size:1.2rem;">⭐</span><span
+                                        style="color:rgba(255,255,255,0.7);font-size:0.88rem;">Top 50 Real Estate Firms
+                                        – USA Today 2023</span></div>
+                                <div style="display:flex;align-items:center;gap:0.75rem;"><span
+                                        style="font-size:1.2rem;">🎖️</span><span
+                                        style="color:rgba(255,255,255,0.7);font-size:0.88rem;">Excellence in Customer
+                                        Service – 2022</span></div>
+                                <div style="display:flex;align-items:center;gap:0.75rem;"><span
+                                        style="font-size:1.2rem;">🌟</span><span
+                                        style="color:rgba(255,255,255,0.7);font-size:0.88rem;">5-Star Rated Agency on
+                                        Google &amp; Yelp</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ TEAM INTRO ════════════════════════════════════════ -->
+    <section class="section-pad bg-off-white">
+        <div class="container">
+            <div class="text-center fade-in" style="margin-bottom:3rem;">
+                <span class="section-tag">👥 Leadership</span>
+                <h2 class="section-title">Meet the Leadership Team</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Visionary leaders who built PrimeNest into the company it is today.</p>
+            </div>
+            <div class="agents-grid">
+                <div class="agent-card fade-in">
+                    <div class="agent-img-wrap">
+                        <img src="images/agent-james.png" alt="James Carter, CEO" loading="lazy" />
+                        <div class="agent-overlay"></div>
+                    </div>
+                    <div class="agent-body">
+                        <p class="agent-name">James Carter</p>
+                        <p class="agent-role">CEO &amp; Founder</p>
+                        <p style="font-size:0.85rem;color:var(--gray-500);margin-bottom:0.75rem;">15+ years in luxury
+                            real estate. James founded PrimeNest with a vision to revolutionize the property buying
+                            experience.</p>
+                        <div class="agent-divider"></div>
+                        <a href="contact.html" class="btn btn-primary btn-sm"
+                            style="width:100%;justify-content:center;">Contact James</a>
+                    </div>
+                </div>
+                <div class="agent-card fade-in">
+                    <div class="agent-img-wrap">
+                        <img src="images/agent-emily.png" alt="Emily Harrington, COO" loading="lazy" />
+                        <div class="agent-overlay"></div>
+                    </div>
+                    <div class="agent-body">
+                        <p class="agent-name">Emily Harrington</p>
+                        <p class="agent-role">COO &amp; Co-Founder</p>
+                        <p style="font-size:0.85rem;color:var(--gray-500);margin-bottom:0.75rem;">Investment and
+                            operations expert with a background in finance. Emily oversees all operations and agent
+                            development.</p>
+                        <div class="agent-divider"></div>
+                        <a href="contact.html" class="btn btn-primary btn-sm"
+                            style="width:100%;justify-content:center;">Contact Emily</a>
+                    </div>
+                </div>
+                <div class="agent-card fade-in">
+                    <div class="agent-img-wrap">
+                        <img src="images/agent-sarah.png" alt="Sarah Mitchell, Director" loading="lazy" />
+                        <div class="agent-overlay"></div>
+                    </div>
+                    <div class="agent-body">
+                        <p class="agent-name">Sarah Mitchell</p>
+                        <p class="agent-role">Director of Sales</p>
+                        <p style="font-size:0.85rem;color:var(--gray-500);margin-bottom:0.75rem;">A top performer with
+                            $400M+ in personal sales, Sarah leads our residential team with passion and precision.</p>
+                        <div class="agent-divider"></div>
+                        <a href="contact.html" class="btn btn-primary btn-sm"
+                            style="width:100%;justify-content:center;">Contact Sarah</a>
+                    </div>
+                </div>
+                <div class="agent-card fade-in">
+                    <div class="agent-img-wrap">
+                        <img src="images/agent-david.png" alt="David Okonkwo, Director" loading="lazy" />
+                        <div class="agent-overlay"></div>
+                    </div>
+                    <div class="agent-body">
+                        <p class="agent-name">David Okonkwo</p>
+                        <p class="agent-role">Director of Commercial</p>
+                        <p style="font-size:0.85rem;color:var(--gray-500);margin-bottom:0.75rem;">Specializing in
+                            commercial and investment properties, David has closed some of our largest and most complex
+                            transactions.</p>
+                        <div class="agent-divider"></div>
+                        <a href="contact.html" class="btn btn-primary btn-sm"
+                            style="width:100%;justify-content:center;">Contact David</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CTA ════════════════════════════════════════════════ -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <span class="section-tag" style="background:rgba(201,168,76,0.15);border-color:rgba(201,168,76,0.3)">🚀
+                    Get Started</span>
+                <h2>Ready to Work With<br>the Best in the Business?</h2>
+                <p>Experience the PrimeNest difference — personalized, professional, and proven.</p>
+                <div class="cta-btns">
+                    <a href="contact.html" class="btn btn-primary">📞 Contact Us Today</a>
+                    <a href="properties.html" class="btn btn-white">Browse Properties</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.5rem;">
+                        <div class="nav-logo-icon">🏠</div>
+                        Prime<span>Nest</span>
+                    </a>
+                    <p>Your trusted partner in real estate since 2009.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="properties.html">Properties</a></li>
+                        <li><a href="agents.html">Our Agents</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="about.html">Mission &amp; Values</a></li>
+                        <li><a href="agents.html">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>350 Fifth Ave, Suite 7000<br>New York, NY 10118</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.26H6.6a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.13 6.13l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.23 17z" />
+                        </svg>
+                        <span>+1 (800) 555-NEST</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 PrimeNest Real Estate. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop"
+        style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border:none;border-radius:50%;cursor:pointer;font-size:1.1rem;box-shadow:0 4px 16px rgba(201,168,76,0.4);opacity:0;pointer-events:none;transition:opacity 0.3s;z-index:500;"
+        aria-label="Back to top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

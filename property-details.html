@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Luxury Estate Villa in Beverly Hills – 5 bedrooms, 4 bathrooms, 4,200 sq ft. Listed by PrimeNest Real Estate." />
+    <title>Luxury Estate Villa – PrimeNest Real Estate</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>" />
+    <style>
+        .detail-layout {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        .detail-sidebar {
+            position: sticky;
+            top: 90px;
+        }
+
+        .detail-price-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--gray-200);
+            margin-bottom: 1.5rem;
+        }
+
+        .detail-price {
+            font-size: 2rem;
+            font-weight: 700;
+            font-family: var(--font-serif);
+            color: var(--navy);
+        }
+
+        .detail-price span {
+            font-size: 1rem;
+            color: var(--gray-500);
+            font-family: var(--font-sans);
+            font-weight: 400;
+        }
+
+        .agent-mini-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--gray-200);
+        }
+
+        .agent-mini-photo {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+            border: 3px solid var(--gold);
+        }
+
+        .map-section {
+            margin-top: 1.5rem;
+        }
+
+        @media (max-width: 900px) {
+            .detail-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .detail-sidebar {
+                position: static;
+            }
+        }
+
+        .feature-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: var(--off-white);
+            border: 1px solid var(--gray-200);
+            border-radius: 50px;
+            padding: 0.4rem 0.9rem;
+            font-size: 0.82rem;
+            color: var(--gray-700);
+            margin: 0.25rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="nav-logo">
+                    <div class="nav-logo-icon">🏠</div>
+                    Prime<span>Nest</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="properties.html" class="active">Properties</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="agents.html">Agents</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- ═══ PAGE HEADER ═══════════════════════════════════════ -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">›</span>
+                <a href="properties.html">Properties</a>
+                <span class="sep">›</span>
+                <span>Luxury Estate Villa</span>
+            </div>
+            <h1>Luxury Estate Villa</h1>
+            <p>Beverly Hills, California · Listed by PrimeNest Real Estate</p>
+        </div>
+    </header>
+
+    <!-- ═══ PROPERTY DETAIL ═══════════════════════════════════ -->
+    <section class="section-pad">
+        <div class="container">
+            <div class="detail-layout">
+
+                <!-- Left: Main Content -->
+                <div>
+                    <!-- Gallery -->
+                    <div class="gallery-main fade-in">
+                        <img src="images/property-villa.png" alt="Luxury Estate Villa" id="mainGalleryImg" />
+                    </div>
+                    <div class="gallery-thumbs fade-in" style="margin-bottom:2.5rem;">
+                        <div class="gallery-thumb active"><img src="images/property-villa.png" alt="Villa exterior" />
+                        </div>
+                        <div class="gallery-thumb"><img src="images/property-penthouse.png" alt="Interior view" /></div>
+                        <div class="gallery-thumb"><img src="images/property-condo.png" alt="Pool area" /></div>
+                        <div class="gallery-thumb"><img src="images/property-townhouse.png" alt="Garden" /></div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="form-card fade-in" style="margin-bottom:2rem;">
+                        <h2 style="font-size:1.4rem;margin-bottom:0.5rem;">Property Overview</h2>
+                        <div class="gold-bar"></div>
+                        <p style="margin-bottom:1.25rem;">This breathtaking Luxury Estate Villa in the heart of Beverly
+                            Hills offers an unparalleled living experience. Set on nearly an acre of meticulously
+                            landscaped grounds, this architectural masterpiece combines timeless elegance with modern
+                            amenities.</p>
+                        <p>Featuring 5 spacious bedrooms, 4 beautifully appointed bathrooms, a chef's kitchen with
+                            top-of-the-line appliances, and an expansive open-plan living area that flows seamlessly to
+                            the outdoors. The resort-style pool and spa, combined with the manicured gardens, create the
+                            perfect oasis for relaxation and entertaining.</p>
+                    </div>
+
+                    <!-- Key Features -->
+                    <div class="form-card fade-in" style="margin-bottom:2rem;">
+                        <h3 style="margin-bottom:1.25rem;">Key Features</h3>
+                        <div class="detail-features-grid">
+                            <div class="detail-feature">
+                                <span class="detail-feature-icon">🛏️</span>
+                                <div>
+                                    <strong>5 Bedrooms</strong>
+                                    <span>Including master suite</span>
+                                </div>
+                            </div>
+                            <div class="detail-feature">
+                                <span class="detail-feature-icon">🚿</span>
+                                <div>
+                                    <strong>4 Bathrooms</strong>
+                                    <span>Fully en-suite</span>
+                                </div>
+                            </div>
+                            <div class="detail-feature">
+                                <span class="detail-feature-icon">🚗</span>
+                                <div>
+                                    <strong>3-Car Garage</strong>
+                                    <span>Heated, secure</span>
+                                </div>
+                            </div>
+                            <div class="detail-feature">
+                                <span class="detail-feature-icon">📐</span>
+                                <div>
+                                    <strong>4,200 sq ft</strong>
+                                    <span>Interior living area</span>
+                                </div>
+                            </div>
+                            <div class="detail-feature">
+                                <span class="detail-feature-icon">🏊</span>
+                                <div>
+                                    <strong>Private Pool</strong>
+                                    <span>Heated infinity pool</span>
+                                </div>
+                            </div>
+                            <div class="detail-feature">
+                                <span class="detail-feature-icon">🌿</span>
+                                <div>
+                                    <strong>0.9 Acre Lot</strong>
+                                    <span>Manicured gardens</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Amenities -->
+                    <div class="form-card fade-in" style="margin-bottom:2rem;">
+                        <h3 style="margin-bottom:1.25rem;">Amenities &amp; Features</h3>
+                        <div>
+                            <span class="feature-tag">🍳 Gourmet Kitchen</span>
+                            <span class="feature-tag">🎬 Home Theater</span>
+                            <span class="feature-tag">🏋️ Fitness Room</span>
+                            <span class="feature-tag">🔒 Smart Home</span>
+                            <span class="feature-tag">🌡️ Central A/C</span>
+                            <span class="feature-tag">🌳 Landscaped Gardens</span>
+                            <span class="feature-tag">🔥 Outdoor Fireplace</span>
+                            <span class="feature-tag">📡 Fiber Internet</span>
+                            <span class="feature-tag">⚡ EV Charger</span>
+                            <span class="feature-tag">🛡️ Security System</span>
+                            <span class="feature-tag">☀️ Solar Panels</span>
+                            <span class="feature-tag">🍷 Wine Cellar</span>
+                        </div>
+                    </div>
+
+                    <!-- Inquiry Form -->
+                    <div class="form-card fade-in" id="inquiry">
+                        <h3 style="margin-bottom:0.5rem;">Send an Inquiry</h3>
+                        <div class="gold-bar"></div>
+                        <p style="margin-bottom:1.5rem;font-size:0.9rem;color:var(--gray-500)">Interested in this
+                            property? Fill in the form below and our agent will get back to you within 24 hours.</p>
+                        <form name="property-inquiry" method="POST" data-netlify="true">
+                            <input type="hidden" name="property" value="Luxury Estate Villa – Beverly Hills" />
+                            <div class="form-row">
+                                <div class="form-group"><label>Full Name *</label><input type="text" name="name"
+                                        placeholder="John Smith" required /></div>
+                                <div class="form-group"><label>Email Address *</label><input type="email" name="email"
+                                        placeholder="john@example.com" required /></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Phone Number</label><input type="tel" name="phone"
+                                        placeholder="+1 (555) 000-0000" /></div>
+                                <div class="form-group"><label>Preferred Contact Method</label>
+                                    <select name="contact_method">
+                                        <option>Email</option>
+                                        <option>Phone</option>
+                                        <option>Either</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group"><label>Your Message</label><textarea name="message" rows="4"
+                                    placeholder="I'm interested in scheduling a viewing of this property…"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width:100%">📨 Send Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Right: Sidebar -->
+                <div class="detail-sidebar">
+                    <div class="detail-price-card fade-in">
+                        <span class="property-badge" style="margin-bottom:0.75rem;display:inline-block">Featured</span>
+                        <div class="detail-price">$1,250,000 <span>/ property</span></div>
+                        <div class="property-location" style="margin:0.75rem 0 1.25rem;">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            Beverly Hills, CA 90210
+                        </div>
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem;margin-bottom:1.5rem;">
+                            <div
+                                style="text-align:center;padding:0.75rem;background:var(--off-white);border-radius:var(--radius-sm);">
+                                <div style="font-size:1.3rem;">🛏️</div>
+                                <div style="font-size:0.75rem;color:var(--gray-500);">5 Beds</div>
+                            </div>
+                            <div
+                                style="text-align:center;padding:0.75rem;background:var(--off-white);border-radius:var(--radius-sm);">
+                                <div style="font-size:1.3rem;">🚿</div>
+                                <div style="font-size:0.75rem;color:var(--gray-500);">4 Baths</div>
+                            </div>
+                            <div
+                                style="text-align:center;padding:0.75rem;background:var(--off-white);border-radius:var(--radius-sm);">
+                                <div style="font-size:1.3rem;">📐</div>
+                                <div style="font-size:0.75rem;color:var(--gray-500);">4,200 sq ft</div>
+                            </div>
+                            <div
+                                style="text-align:center;padding:0.75rem;background:var(--off-white);border-radius:var(--radius-sm);">
+                                <div style="font-size:1.3rem;">🚗</div>
+                                <div style="font-size:0.75rem;color:var(--gray-500);">3 Garage</div>
+                            </div>
+                        </div>
+                        <a href="#inquiry" class="btn btn-primary"
+                            style="width:100%;justify-content:center;margin-bottom:0.75rem;">📨 Send Inquiry</a>
+                        <a href="contact.html" class="btn btn-navy" style="width:100%;justify-content:center;">📞 Call
+                            Agent</a>
+                    </div>
+
+                    <!-- Agent Mini Card -->
+                    <div class="agent-mini-card fade-in">
+                        <p
+                            style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--gold);margin-bottom:1rem;">
+                            Listed By</p>
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+                            <img src="images/agent-james.png" alt="James Carter" class="agent-mini-photo" />
+                            <div>
+                                <p style="font-weight:700;color:var(--navy);">James Carter</p>
+                                <p style="font-size:0.8rem;color:var(--gray-500);">Luxury Specialist</p>
+                                <div style="display:flex;gap:0.25rem;margin-top:0.2rem;">
+                                    <span style="color:var(--gold);font-size:0.7rem;">★★★★★</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="font-size:0.85rem;color:var(--gray-500);margin-bottom:0.4rem;">📞 <a
+                                href="tel:+12125550101" style="color:var(--navy);font-weight:500;">+1 (212) 555-0101</a>
+                        </div>
+                        <div style="font-size:0.85rem;color:var(--gray-500);margin-bottom:1rem;">✉️ <a
+                                href="mailto:james@primenest.com"
+                                style="color:var(--navy);font-weight:500;">james@primenest.com</a></div>
+                        <a href="agents.html" class="btn btn-outline btn-sm"
+                            style="width:100%;justify-content:center;">View Profile</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.5rem;">
+                        <div class="nav-logo-icon">🏠</div>
+                        Prime<span>Nest</span>
+                    </a>
+                    <p>Your trusted partner in real estate since 2009.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="properties.html">Properties</a></li>
+                        <li><a href="agents.html">Our Agents</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Property Types</h4>
+                    <ul>
+                        <li><a href="properties.html">Apartments</a></li>
+                        <li><a href="properties.html">Villas &amp; Estates</a></li>
+                        <li><a href="properties.html">Townhouses</a></li>
+                        <li><a href="properties.html">Penthouses</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>350 Fifth Ave, Suite 7000<br>New York, NY 10118</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.26H6.6a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.13 6.13l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.23 17z" />
+                        </svg>
+                        <span>+1 (800) 555-NEST</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 PrimeNest Real Estate. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop"
+        style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border:none;border-radius:50%;cursor:pointer;font-size:1.1rem;box-shadow:0 4px 16px rgba(201,168,76,0.4);opacity:0;pointer-events:none;transition:opacity 0.3s;z-index:500;"
+        aria-label="Back to top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
